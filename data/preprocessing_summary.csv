@@ -1,0 +1,6 @@
+Dataset,Rows,Columns
+Complete Cleaned Dataset,107937,33
+Training Features,86349,37
+Testing Features,21588,37
+Training Target,86349,1
+Testing Target,21588,1

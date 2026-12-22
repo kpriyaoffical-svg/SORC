@@ -1,0 +1,12 @@
+Selected_Original_Feature
+warehouse_capacity_units
+monthly_demand_forecast_units
+historical_monthly_demand_units
+current_stock_units
+domestic_production_capacity_units
+import_dependency_pct
+in_transit_units
+domestic_surge_capacity_units
+unit_procurement_cost_usd
+near_expiry_units
+monthly_holding_cost_usd

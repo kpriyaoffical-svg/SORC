@@ -1,0 +1,16 @@
+Feature,Importance
+numerical__monthly_demand_forecast_units,0.5946357
+numerical__warehouse_capacity_units,0.18322243
+numerical__import_dependency_pct,0.03493391
+numerical__service_level_pct,0.017441336
+numerical__lead_time_days,0.01705111
+numerical__historical_monthly_demand_units,0.014116718
+categorical__item_category_Diagnostics,0.011730602
+numerical__criticality_level,0.0094821965
+numerical__unit_procurement_cost_usd,0.00876312
+categorical__region_Region_2,0.0077836746
+numerical__demand_volatility_pct,0.006680449
+numerical__geopolitical_risk_score,0.006525775
+categorical__item_category_Consumables,0.0062955357
+categorical__item_category_Devices,0.005645344
+categorical__region_Region_5,0.0055434587
