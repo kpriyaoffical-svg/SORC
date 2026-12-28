@@ -1,0 +1,2 @@
+Original_Records,Selected_Original_Features,Final_Usable_Features,Final_Encoded_Features,Training_Records,Testing_Records,Training_Percentage,Testing_Percentage,Training_Start_Date,Training_End_Date,Testing_Start_Date,Testing_End_Date,Same_Date_Overlap,Missing_Values_Training,Missing_Values_Testing
+107937,11,11,11,85500,22437,79.21,20.79,2020-01-01 00:00:00,2024-09-01 00:00:00,2024-10-01 00:00:00,2025-12-01 00:00:00,0,0,0
